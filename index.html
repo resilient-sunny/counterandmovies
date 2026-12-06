@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+<body>
+    <main class="counter">
+        <h1>Counter</h1>
+        <p class="counter-display">
+            <span class="counter-label" id="count-label">Current count</span>
+            <output id="count" aria-labelledby="count-label" aria-live="polite">99</output>
+        </p>
+        <div class="counter-controls">
+            <button type="button" id="decrement" class="btn btn-step" aria-label="Decrease count">−</button>
+            <button type="button" id="increment" class="btn btn-step btn-primary" aria-label="Increase count">+</button>
+        </div>
+        <button type="button" id="reset" class="btn btn-reset">Reset</button>
+    </main>
+</body>
+</html>
